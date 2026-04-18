@@ -1,48 +1,101 @@
-# Root Finding Calculator using Numerical Methods
+# 🔢 Root Finding Calculator using Numerical Methods
 
 ## 📌 Overview
 
-This project is a GUI-based application that solves mathematical equations using numerical methods.
+This project is a **GUI-based application** developed in Python that solves mathematical equations using different numerical methods.
+It allows users to input functions, select methods, visualize graphs, and analyze iteration steps easily.
 
-## ⚙️ Methods Implemented
+---
 
-* Bisection Method
-* Regula Falsi Method
-* Secant Method
-* Newton-Raphson Method
-* Fixed Point Iteration
+## ⚙️ Numerical Methods Implemented
+
+* 🔹 Bisection Method
+* 🔹 Regula Falsi Method
+* 🔹 Secant Method
+* 🔹 Newton-Raphson Method
+* 🔹 Fixed Point Iteration
+
+---
 
 ## ✨ Features
 
-* User-friendly GUI
-* Automatic initial guess
-* Iteration table
-* Graph visualization
-* Export results (CSV & PDF)
+* 🎯 User-friendly graphical interface
+* ⚡ Automatic initial guess generation
+* 📊 Step-by-step iteration table
+* 📈 Graph visualization of functions
+* 📂 Export results (CSV & PDF report)
+* 🔄 Multiple method comparison (manual)
+
+---
 
 ## 🛠️ Tech Stack
 
-* Python
-* CustomTkinter
-* NumPy
-* SymPy
-* Matplotlib
+* **Python**
+* **CustomTkinter (GUI)**
+* **NumPy**
+* **SymPy**
+* **Matplotlib**
+* **ReportLab**
+
+---
 
 ## ▶️ How to Run
 
+### 1️⃣ Install dependencies
+
 ```bash
 pip install -r requirements.txt
+```
+
+### 2️⃣ Run the application
+
+```bash
 python main.py
 ```
 
+---
+
 ## 📷 Screenshots
 
-(Add your screenshots here)
+### 🔹 User Interface
+
+![UI](screenshots/ui.png)
+
+### 🔹 Graph Visualization
+
+![Graph](screenshots/graph.png)
+
+### 🔹 PDF Report Output
+
+![PDF](screenshots/pdf-report.png)
+
+
+---
+
+## 🎯 Applications
+
+* 📘 Learning numerical methods
+* 🧮 Solving non-linear equations
+* 📊 Engineering and scientific calculations
+* 🎓 Academic projects and analysis
+
+---
+
+## 🚀 Future Improvements
+
+* Add more numerical methods
+* Method comparison dashboard
+* Web-based version
+* Animated iteration visualization
+
+---
 
 ## 👨‍💻 Developed By
 
 * Harshit
-* Krishna Kumar Choudhary
-* Hiranya Sudha
-* Tamanna Jha
-* Vankayala Pallavi
+
+---
+
+## ⭐ If you like this project
+
+Give it a **star ⭐ on GitHub** — it helps!
